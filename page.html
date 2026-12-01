@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KRMU 2027 - College Event Registration</title>
+</head>
+<body>
+
+  <header id="home">
+    <h1>KRMU 2027 - Annual College Fest</h1>
+    <p>Join us for three days of technology, culture and competition. Register now to take part in your favourite events.</p>
+    <nav>
+      <a href="#home">Home</a> |
+      <a href="#about">About Event</a> |
+      <a href="#schedule">Schedule</a> |
+      <a href="#registration">Registration</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <h2>About Event</h2>
+      <img src="https://s3.youthkiawaaz.com/wp-content/uploads/2014/03/06101521/moodindigo-720x450.jpg" alt="Students participating in the KRMU college fest" width="500">
+      <p>KRMU is our annual inter-department college fest where students showcase their talent in technical, cultural and sports events.</p>
+      <h3>Activities Included</h3>
+      <ul>
+        <li>Hackathon</li>
+        <li>Quiz Competition</li>
+        <li>Debate</li>
+        <li>Dance Competition</li>
+        <li>Singing Competition</li>
+        <li>Photography Contest</li>
+      </ul>
+    </section>
+
+    <section id="schedule">
+      <h2>Event Schedule</h2>
+      <table border="1" cellpadding="8" cellspacing="0">
+        <caption>KRMU 2027 Schedule</caption>
+        <thead>
+          <tr>
+            <th>Event Name</th>
+            <th>Date</th>
+            <th>Time</th>
+            <th>Venue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Hackathon</td>
+            <td>10 March 2027</td>
+            <td>9:00 AM</td>
+            <td>Computer Lab 2</td>
+          </tr>
+          <tr>
+            <td>Quiz Competition</td>
+            <td>10 March 2027</td>
+            <td>2:00 PM</td>
+            <td>Seminar Hall</td>
+          </tr>
+          <tr>
+            <td>Debate</td>
+            <td>11 March 2027</td>
+            <td>10:00 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Dance Competition</td>
+            <td>11 March 2027</td>
+            <td>4:00 PM</td>
+            <td>Open Air Theatre</td>
+          </tr>
+          <tr>
+            <td>Singing Competition</td>
+            <td>12 March 2027</td>
+            <td>11:00 AM</td>
+            <td>Main Auditorium</td>
+          </tr>
+          <tr>
+            <td>Photography Contest</td>
+            <td>12 March 2027</td>
+            <td>3:00 PM</td>
+            <td>Art Gallery</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section id="registration">
+      <h2>Registration Form</h2>
+      <form action="#" method="post">
+
+        <p>
+          <label for="name">Full Name:</label><br>
+          <input type="text" id="name" name="name" required>
+        </p>
+
+        <p>
+          <label for="email">Email:</label><br>
+          <input type="email" id="email" name="email" required>
+        </p>
+
+        <p>
+          <label for="phone">Phone Number:</label><br>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" maxlength="10" placeholder="10-digit number" required>
+        </p>
+
+        <fieldset>
+          <legend>Gender</legend>
+          <input type="radio" id="male" name="gender" value="male" required>
+          <label for="male">Male</label>
+          <input type="radio" id="female" name="gender" value="female">
+          <label for="female">Female</label>
+          <input type="radio" id="other" name="gender" value="other">
+          <label for="other">Other</label>
+        </fieldset>
+
+        <p>
+          <label for="course">Course/Department:</label><br>
+          <select id="course" name="course" required>
+            <option value="">-- Select Course --</option>
+            <option value="btech-cse">B.Tech CSE</option>
+            <option value="bca">BCA</option>
+            <option value="bba">BBA</option>
+            <option value="bsc">B.Sc</option>
+            <option value="bcom">B.Com</option>
+            <option value="other">Other</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="event">Select Event:</label><br>
+          <select id="event" name="event" required>
+            <option value="">-- Select Event --</option>
+            <option value="hackathon">Hackathon</option>
+            <option value="quiz">Quiz Competition</option>
+            <option value="debate">Debate</option>
+            <option value="dance">Dance Competition</option>
+            <option value="singing">Singing Competition</option>
+            <option value="photography">Photography Contest</option>
+          </select>
+        </p>
+
+        <p>
+          <label for="message">Message/Comments:</label><br>
+          <textarea id="message" name="message" rows="4" cols="40"></textarea>
+        </p>
+
+        <p>
+          <input type="submit" value="Submit">
+          <input type="reset" value="Reset">
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2027 KRMU College Fest. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
